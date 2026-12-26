@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Guides Directory | Tails or Toys</title>
+  <meta name="description" content="Search and filter all small-pet care guides across rabbits, guinea pigs, chinchillas, and hedgehogs by species and topic.">
+  <meta property="og:title" content="Care Guides Directory | Tails or Toys">
+  <meta property="og:description" content="Searchable editorial care guide index for rabbits, guinea pigs, chinchillas, and hedgehogs.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-nav="care-guides">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-disclosure"></div>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <nav class="breadcrumbs breadcrumbs--on-dark" aria-label="Breadcrumb">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Home</a></li>
+            <li class="breadcrumbs__item" aria-current="page"><span>Care Guides</span></li>
+          </ol>
+        </nav>
+        <span class="eyebrow eyebrow--on-dark">Editorial Directory</span>
+        <h1 class="page-hero__title">Small-Pet Care Guides</h1>
+        <p class="page-hero__intro">Search by keyword, filter by species, and explore practical setup advice across housing, bedding, hay feeding, enrichment, temperature, and exercise wheels.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="directory-controls">
+          <div class="filter-controls" data-filter-for="all-care-grid" data-filter-type="animal" role="group" aria-label="Filter care guides by animal">
+            <button type="button" class="filter-btn is-active" data-filter-value="all" aria-pressed="true">All Animals <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="rabbits" aria-pressed="false">Rabbits <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="guinea-pigs" aria-pressed="false">Guinea Pigs <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="chinchillas" aria-pressed="false">Chinchillas <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="hedgehogs" aria-pressed="false">Hedgehogs <span class="filter-btn__count">0</span></button>
+          </div>
+          <div class="directory-search">
+            <label for="care-directory-search" class="sr-only">Search care guides</label>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input id="care-directory-search" type="search" placeholder="Search titles or topics…" data-search-for="all-care-grid" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="topic-row" role="group" aria-label="Filter care guides by topic">
+          <span class="topic-row__label">Topics:</span>
+          <button type="button" class="topic-chip is-active" data-topic-for="all-care-grid" data-topic-value="all">All Topics</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="housing">Housing &amp; Cages</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="bedding">Bedding</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="hay">Hay &amp; Feeding</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="enrichment">Enrichment</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="temperature">Temperature</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="dust">Dust Baths</button>
+          <button type="button" class="topic-chip" data-topic-for="all-care-grid" data-topic-value="wheel">Wheels</button>
+        </div>
+
+        <p class="filter-status" data-filter-status="all-care-grid" aria-live="polite" style="margin-bottom:1.25rem"></p>
+
+        <div class="articles-grid" id="all-care-grid" data-article-grid="all-care" data-page-size="9" data-link-label="Read More"></div>
+
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn-outline" data-load-more="all-care-grid" hidden>Load More Care Guides</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-warm" hidden>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Your Reading History</span>
+            <h2 class="section-header__title">Recently viewed</h2>
+          </div>
+        </div>
+        <div class="hscroll-strip" data-recently-viewed="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/data-fallback.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/effects.js"></script>
+</body>
+</html>

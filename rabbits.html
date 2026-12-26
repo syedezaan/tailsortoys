@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabbits — Magazine Guide, Best Lists &amp; Reviews | Tails or Toys</title>
+  <meta name="description" content="Explore indoor rabbit housing essentials, safe bedding guides, hay feeding basics, enrichment ideas, best litter box lists, and product reviews.">
+  <meta property="og:title" content="Rabbits | Tails or Toys">
+  <meta property="og:description" content="Care guides, best product lists, and reviews for indoor rabbit owners.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-nav="rabbits">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-disclosure"></div>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__grid">
+        <div>
+          <nav class="breadcrumbs breadcrumbs--on-dark" aria-label="Breadcrumb">
+            <ol class="breadcrumbs__list">
+              <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Home</a></li>
+              <li class="breadcrumbs__item" aria-current="page"><span>Rabbits</span></li>
+            </ol>
+          </nav>
+          <span class="eyebrow eyebrow--on-dark">Species Edition · Rabbits</span>
+          <h1 class="page-hero__title">Rabbits</h1>
+          <p class="page-hero__intro">Spacious indoor pens, unscented litter, fragrant grass hay, and simple daily enrichment — curated clearly so every rabbit setup feels calm and easy to maintain.</p>
+          <div class="page-hero__actions">
+            <a class="btn btn-primary btn-sm" href="rabbits-care-guides.html">Rabbit Care Guides</a>
+            <a class="btn btn-outline-light btn-sm" href="rabbits-best-lists.html">Best Lists &amp; Reviews</a>
+          </div>
+        </div>
+        <div class="page-hero__media">
+          <img src="assets/images/rabbit-hero.jpg" alt="Domestic Holland Lop rabbit resting inside a bright indoor pen" width="640" height="480">
+        </div>
+      </div>
+    </section>
+
+    <div class="subnav-strip" aria-label="Rabbit section navigation">
+      <div class="container subnav-strip__inner">
+        <div class="subnav-strip__links">
+          <a class="subnav-strip__link is-active" href="rabbits.html" aria-current="page">All Rabbit Articles</a>
+          <a class="subnav-strip__link" href="rabbits-care-guides.html">Care Guides</a>
+          <a class="subnav-strip__link" href="rabbits-best-lists.html">Best Lists &amp; Reviews</a>
+        </div>
+        <a class="text-link" href="index.html#pet-gear-finder">Open Gear Finder →</a>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div data-split-feature="rabbits"></div>
+
+        <div class="topic-row" role="group" aria-label="Explore rabbit topics">
+          <span class="topic-row__label">Explore Topics:</span>
+          <button type="button" class="topic-chip is-active" data-topic-for="rabbits-main-grid" data-topic-value="all">All</button>
+          <button type="button" class="topic-chip" data-topic-for="rabbits-main-grid" data-topic-value="housing">Housing</button>
+          <button type="button" class="topic-chip" data-topic-for="rabbits-main-grid" data-topic-value="hay">Feeding &amp; Hay</button>
+          <button type="button" class="topic-chip" data-topic-for="rabbits-main-grid" data-topic-value="bedding">Bedding</button>
+          <button type="button" class="topic-chip" data-topic-for="rabbits-main-grid" data-topic-value="litter">Litter Boxes</button>
+          <button type="button" class="topic-chip" data-topic-for="rabbits-main-grid" data-topic-value="enrichment">Enrichment</button>
+        </div>
+
+        <div class="filter-bar" data-filter-for="rabbits-main-grid" data-filter-type="category">
+          <div class="filter-controls" role="group" aria-label="Filter rabbit articles by category">
+            <button type="button" class="filter-btn is-active" data-filter-value="all" aria-pressed="true">All <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="Care Guide" aria-pressed="false">Care Guides <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="Best List" aria-pressed="false">Best Lists <span class="filter-btn__count">0</span></button>
+            <button type="button" class="filter-btn" data-filter-value="Review" aria-pressed="false">Reviews <span class="filter-btn__count">0</span></button>
+          </div>
+          <p class="filter-status" data-filter-status="rabbits-main-grid" aria-live="polite"></p>
+        </div>
+
+        <div class="articles-grid" id="rabbits-main-grid" data-article-grid="animal-main" data-animal="rabbits" data-show-animal="false"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/data-fallback.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/effects.js"></script>
+</body>
+</html>

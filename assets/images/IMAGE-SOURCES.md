@@ -1,0 +1,76 @@
+# Tails or Toys — Article Image Sources
+
+The 24 article records use 24 different image URLs. These are externally hosted stock-photo URLs (not bundled image binaries), so the website needs an internet connection to display them. Pexels, Pixabay and PAKUTASO source/license pages are listed below. Review each source's current terms before commercial publication and retain this file with the project.
+
+- **rb-01** — Brown rabbit resting inside a pet carrier with hay
+  - Image: https://images.pexels.com/photos/9769857/pexels-photo-9769857.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/9769857/ — Pexels Free License (source page marks photo free to use)
+- **rb-02** — White rabbit with dark-tipped ears resting on soft wood shavings
+  - Image: https://images.pexels.com/photos/17518808/pexels-photo-17518808.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/17518808/ — Pexels Free License (source page marks photo free to use)
+- **rb-03** — Rabbit eating fresh grass inside its enclosure
+  - Image: https://images.pexels.com/photos/10988279/pexels-photo-10988279.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/10988279/ — Pexels Free License (source page marks photo free to use)
+- **rb-04** — Two pet rabbits exploring an indoor space behind a wooden log
+  - Image: https://images.pexels.com/photos/7396961/pexels-photo-7396961.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/7396961/ — Pexels Free License (source page marks photo free to use)
+- **rb-05** — Rabbit resting beside a wire enclosure
+  - Image: https://images.pexels.com/photos/18631413/pexels-photo-18631413.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/18631413/ — Pexels Free License (source page marks photo free to use)
+- **rb-06** — Brown rabbit sitting calmly inside a wooden hutch
+  - Image: https://images.pexels.com/photos/35675912/pexels-photo-35675912.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/35675912/ — Pexels Free License (source page marks photo free to use)
+- **gp-01** — Tricolor guinea pig inside an indoor cage with straw and a blue hideout
+  - Image: https://images.pexels.com/photos/5105475/pexels-photo-5105475.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/5105475/ — Pexels Free License (source page marks photo free to use)
+- **gp-02** — Guinea pig resting gently in a person's hand
+  - Image: https://images.pexels.com/photos/4383760/pexels-photo-4383760.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/4383760/ — Pexels Free License (source page marks photo free to use)
+- **gp-03** — Guinea pig eating a piece of apple
+  - Image: https://images.pexels.com/photos/20839546/pexels-photo-20839546.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/20839546/ — Pexels Free License (source page marks photo free to use)
+- **gp-04** — Brown, black and white guinea pig against a dark background
+  - Image: https://images.pexels.com/photos/4383759/pexels-photo-4383759.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/4383759/ — Pexels Free License (source page marks photo free to use)
+- **gp-05** — Black and white guinea pig resting indoors
+  - Image: https://images.pexels.com/photos/20330602/pexels-photo-20330602.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/20330602/ — Pexels Free License (source page marks photo free to use)
+- **gp-06** — Guinea pig eating in a rustic setting
+  - Image: https://images.pexels.com/photos/9504690/pexels-photo-9504690.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/9504690/ — Pexels Free License (source page marks photo free to use)
+- **ch-01** — Gray chinchilla resting on a light-colored surface
+  - Image: https://images.pexels.com/photos/8434701/pexels-photo-8434701.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/8434701/ — Pexels Free License (source page marks photo free to use)
+- **ch-02** — Gray chinchilla holding food in its paws
+  - Image: https://images.pexels.com/photos/37799576/pexels-photo-37799576.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/37799576/ — Pexels Free License (source page marks photo free to use)
+- **ch-03** — Two chinchillas exploring a wooden branch platform
+  - Image: https://cdn.pixabay.com/photo/2020/02/08/16/06/chinchilla-4830469_1280.jpg
+  - Source / license: https://pixabay.com/photos/chinchilla-domestic-animal-animal-4830469/ — Pixabay Content License (source page marks image free to use)
+- **ch-04** — Gray chinchilla standing on a wooden branch platform
+  - Image: https://cdn.pixabay.com/photo/2020/02/08/16/06/chinchilla-4830463_1280.jpg
+  - Source / license: https://pixabay.com/photos/chinchilla-domestic-animal-animal-4830463/ — Pixabay Content License (source page marks image free to use)
+- **ch-05** — Close-up portrait of a gray chinchilla with large ears and whiskers
+  - Image: https://cdn.pixabay.com/photo/2015/04/15/06/01/chinchilla-723359_1280.jpg
+  - Source / license: https://pixabay.com/photos/chinchilla-domestic-animal-rodent-723359/ — Pixabay Content License (source page marks image free to use)
+- **ch-06** — Gray chinchilla resting inside a cork-bark hide
+  - Image: https://cdn.pixabay.com/photo/2019/12/28/21/56/chinchilla-4725861_1280.jpg
+  - Source / license: https://pixabay.com/photos/chinchilla-gray-domestic-animal-4725861/ — Pixabay Content License (source page marks image free to use)
+- **hg-01** — Close-up portrait of an African pygmy hedgehog
+  - Image: https://images.pexels.com/photos/38914437/pexels-photo-38914437.jpeg?auto=compress&cs=tinysrgb&w=1200
+  - Source / license: https://www.pexels.com/photo/38914437/ — Pexels Free License (source page marks photo free to use)
+- **hg-02** — Pet hedgehog sitting on a green mat indoors
+  - Image: https://download.pakutaso.com/shared/img/thumb/KAZUHIRO171013104.jpg
+  - Source / license: https://www.pakutaso.com/en/20190227043post-19496.html — PAKUTASO free commercial-use terms; review current terms before publication
+- **hg-03** — African pygmy hedgehog in a close-up outdoor portrait
+  - Image: https://cdn.pixabay.com/photo/2016/11/27/14/42/african-1862973_1280.jpg
+  - Source / license: https://pixabay.com/photos/african-dwarf-hedgehog-cute-pet-1862973/ — Pixabay Content License (source page marks image free to use)
+- **hg-04** — African pygmy hedgehog walking through grass
+  - Image: https://cdn.pixabay.com/photo/2016/11/27/14/42/african-1862972_1280.jpg
+  - Source / license: https://pixabay.com/photos/african-dwarf-hedgehog-cute-pet-1862972/ — Pixabay Content License (source page marks image free to use)
+- **hg-05** — Brown and beige African pygmy hedgehog in side profile
+  - Image: https://download.pakutaso.com/shared/img/thumb/KAZUHIRO171013013.jpg
+  - Source / license: https://www.pakutaso.com/en/20190258044post-19475.html — PAKUTASO free commercial-use terms; review current terms before publication
+- **hg-06** — Two African pygmy hedgehogs resting close together
+  - Image: https://download.pakutaso.com/shared/img/thumb/KAZUHIRO171013025.jpg
+  - Source / license: https://www.pakutaso.com/en/20190235057post-19470.html — PAKUTASO free commercial-use terms; review current terms before publication
